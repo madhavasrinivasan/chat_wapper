@@ -1,0 +1,20 @@
+{
+  "name": "chat_wrapper",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/madhavasrinivasan/chat_wapper#readme",
+  "bugs": {
+    "url": "https://github.com/madhavasrinivasan/chat_wapper/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/madhavasrinivasan/chat_wapper.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run dev "
+  }
+}
